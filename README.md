@@ -8,7 +8,7 @@ Many production outages happen due to missing or malformed environment variables
 ## Quickstart
 
 ```python
-from envguard import load_env, require_env
+from env import load_env, require_env
 
 # Load variables from local .env file
 load_env(".env")
